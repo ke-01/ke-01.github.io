@@ -6,7 +6,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-He is currently an algorithm engineer at Tencent, where he works on LLMs for search, AI search, and generative retrieval. He received his M.S. degree from the Gaoling School of Artificial Intelligence at Renmin University of China in June 2026. During his studies, he conducted research at the [IIR lab](https://ruc-iir-lab.github.io/) under the supervision of Prof. [Jun Xu](https://scholar.google.com/citations?user=su14mcEAAAAJ). 
+He is currently an algorithm engineer at Tencent, where he works on LLMs for search, AI search, and generative retrieval. He received his M.S. degree from the Gaoling School of Artificial Intelligence at Renmin University of China. During his studies, he conducted research at the [IIR lab](https://ruc-iir-lab.github.io/) under the supervision of Prof. [Jun Xu](https://scholar.google.com/citations?user=su14mcEAAAAJ). 
 
 Education
 ======
@@ -45,7 +45,7 @@ Selected works on search and RAG:
   **Kepu Zhang**, Zhongxiang Sun, Weijie Yu, Xiaoxue Zang, Kai Zheng, Yang Song, Han Li, Jun Xu. <br>
   **(SIGIR'26)**<br>
 * **Sandwich Reasoning: An Answer-Reasoning-Answer Approach for Low-Latency Query Correction** <br>
-* Chen Zhang\*, **Kepu Zhang\***, Jiatong Zhang, Xiao Zhang, Jun Xu. <br>
+  Chen Zhang\*, **Kepu Zhang\***, Jiatong Zhang, Xiao Zhang, Jun Xu. <br>
   **(CIKM'26)**<br>
 * **Trigger<sup>3</sup>: Refining Query Correction via Adaptive Model Selector.** <br>
   **Kepu Zhang**, Zhongxiang Sun, Xiao Zhang, Xiaoxue Zang, Kai Zheng, Yang Song, Jun Xu. <br>
@@ -58,6 +58,7 @@ Selected works on search and RAG:
   **(ACL'25 Findings)**<br>
 
 *Equal contribution.
+
 More works are available on [Google Scholar](https://scholar.google.com/citations?user=7s1HXdcAAAAJ)
 
 Teaching and Academic Service
